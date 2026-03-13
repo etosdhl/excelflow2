@@ -1,0 +1,5 @@
+{
+  "name": "Excel Workflow Processor",
+  "description": "A tool to process Excel files based on configurable workflows.",
+  "requestFramePermissions": []
+}
